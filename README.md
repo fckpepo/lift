@@ -35,3 +35,5 @@ Sem agachamento livre, Smith, afundo, corrida ou salto. Hack em amplitude sem do
 ## Local
 
 Conclusões ficam no `localStorage` do aparelho. Sem backend e sem dieta nesta versão.
+
+Licença: [GNU Affero General Public License v3.0](LICENSE).
